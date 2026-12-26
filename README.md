@@ -4,6 +4,8 @@
 
 **English** · [Türkçe](README.tr.md) · [Website](https://yusufyonturk.com/boreas/)
 
+> **Fork note:** This fork is based on ASUS TUF A16 2025 (CachyOS).
+
 <p align="center">
   <img src="docs/demo.gif" alt="Boreas main window in different themes, and the Fans and power page going through its tabs: Power, Processor and Graphics card.">
 </p>
