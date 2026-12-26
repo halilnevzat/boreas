@@ -17,3 +17,6 @@ acp-sessions/
 /.wrongstack/*
 !/.wrongstack/
 !/.wrongstack/project.json
+
+# Local launcher for the WrongStack WebUI
+/wstack-webui.desktop
