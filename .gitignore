@@ -10,3 +10,10 @@ outputs/
 # Left behind by the retired built-in GPU helper (its Rust build output can be gigabytes)
 gpu-engine/
 data/bin/boreas-gpu-engine*
+.temp_files/
+acp-sessions/
+
+.wrongstack/
+/.wrongstack/*
+!/.wrongstack/
+!/.wrongstack/project.json
